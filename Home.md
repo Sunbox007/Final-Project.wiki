@@ -22,6 +22,7 @@ After we repeat these actions until one user get 7 points first, we print the ma
 
 # Materials
 An LCD screen-This is the main stuff to print the whole game. When we want to use it in our game, we need to prepare the LiquidCrystal library. 
+![](Arduino-Tutorial-for-Interfacing-I2C-LCD.webp)
 
 An Arduino uno-Arduino is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc
 
