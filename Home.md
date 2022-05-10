@@ -21,18 +21,30 @@ Count the scores when uses does not catch the ball, and show the counting on the
 After we repeat these actions until one user get 7 points first, we print the massage of winner.
 
 # Materials
-An LCD screen-This is the main stuff to print the whole game. When we want to use it in our game, we need to prepare the LiquidCrystal library. 
-![](Arduino-Tutorial-for-Interfacing-I2C-LCD.webp)
+An LCD screen-This is the main stuff to print the whole game. When we want to use it in our game, we need to prepare the LiquidCrystal library.
+ 
+![](https://github.com/Sunbox007/Final-Project/blob/main/Arduino-Tutorial-for-Interfacing-I2C-LCD.webp)
 
 An Arduino uno-Arduino is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc
 
+![](https://github.com/Sunbox007/Final-Project/blob/main/Introduction-to-Arduino-UNO.png)
+
 4 buttons-Any buttons is ok, but for users easy to click, I use big buttons.
+
+![](https://github.com/Sunbox007/Final-Project/blob/main/COM-10302.webp)
 
 4 resisters-This function is to connect buttons with negative power.
 
+![](https://github.com/Sunbox007/Final-Project/blob/main/Best-Price-Of-High-Current-CR-CRS-336x252.jpg)
+
 22 wires-Connect devices, and let electric go through.
 
+![](https://github.com/Sunbox007/Final-Project/blob/main/81lyrrBqMIL._AC_SX679_PIbundle-120%2CTopRight%2C0%2C0_SH20_.jpg)
+
 # Connection
+![](https://github.com/Sunbox007/Final-Project/blob/main/IMG_0825.JPG)
+
+![](https://github.com/Sunbox007/Final-Project/blob/main/IMG_0824.JPG)
 
 # Coding
 
